@@ -1,1 +1,4 @@
+6f627ea Add Bash event log summarizer
+0f05dfb Remove gitignore file
+64c20c6 Add parcel tracking and Git history outputs
 2ef2486 Initial commit: SwiftBox parcel tracker
