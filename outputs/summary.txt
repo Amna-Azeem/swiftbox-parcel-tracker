@@ -1,0 +1,15 @@
+Total Events: 25
+
+Events per status
+      8 delivered  
+      5 in transit 
+      4 out for delivery
+      5 picked up 
+      3 returned  
+
+Last 5 events:
+Parcel SB1021 delivered
+Parcel SB1022 returned
+Parcel SB1023 out for delivery
+Parcel SB1024 delivered
+Parcel SB1025 picked up
