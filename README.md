@@ -53,3 +53,20 @@ Location: Karachi
 ## Sample Data
 The application uses fictional parcel records stored in `data/parcels.csv`.
 
+## Task 2: Bash Event Log Summarizer
+
+A Bash script that reads parcel event logs and generates a summary.
+
+### Features
+- Counts the total number of parcel events.
+- Counts events by delivery status.
+- Displays the last five parcel events.
+- Checks whether the provided log file exists.
+
+### How to Run
+
+Run the script from the project root:
+
+```bash
+./summarize.sh data/events.log
+
