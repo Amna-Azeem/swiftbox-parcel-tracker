@@ -1,0 +1,23 @@
+name: SwiftBox CI
+
+on:
+  push:
+    branches:
+      - main
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check out repository
+        uses: actions/checkout@v4
+
+      - name: set up node.js
+        uses: actions/setup-node@v4 
+        with:
+          node-version: 22
+
+      - name: run automated tests
+        run: node --test
+
+      - name: build docker image
+        run: docker build -t swiftbox-tracker .
